@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Notices
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-notices?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-notices/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-notices/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-notices?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA notices for [Laravel for Rust](https://laravel.com/rust): register each business or commercial purpose with the [laravel-rust-ccpa](https://github.com/jeffersongoncalves/laravel-rust-ccpa) models it uses, and get everything the privacy policy must disclose (Cal. Civ. Code §1798.130(a)(5); CCPA Regulations §7011): the categories of personal information collected, sensitive, sold and shared, and per purpose its sources, recipients and retention. The privacy policy, the notice at collection (§7012) and the opt-out links (§1798.135(a)) render as HTML in English or Spanish.
 
 Rust port of [jeffersongoncalves/laravel-ccpa-notices](https://github.com/jeffersongoncalves/laravel-ccpa-notices).
